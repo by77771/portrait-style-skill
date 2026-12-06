@@ -1,5 +1,10 @@
 # Portrait Style Skill
 
+![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-A63A2E?style=flat-square)
+![Version](https://img.shields.io/badge/version-0.2.1-E8825A?style=flat-square)
+![Language](https://img.shields.io/badge/docs-中文%20%2F%20English-E3B44C?style=flat-square)
+![Commercial license](https://img.shields.io/badge/商用-需授权-555555?style=flat-square)
+
 一个面向成年男士写真的引导式 Codex Skill。你只需要给一张自拍，它会一步一步带你完成照片检查、风格选择、皮肤与发型设置、方案确认、成片生成和返修。
 
 你不需要会写提示词，也不需要懂摄影参数。Skill 会自动处理身份锁定、痘印与斑点清理、发型重做、头身比例、抠图白边、姿势、手部和光影融合。
@@ -248,7 +253,7 @@ Skill 会交付完整提示词，并说明要把提示词和本人自拍一起�
 1. 在 GitHub 新建仓库，名称填 `portrait-style-skill`，选择 Public。
 2. 上传本文件夹内的全部内容，保持 `.agents`、`.github` 和 `codex` 目录结构。
 3. 进入 **Releases**，选择 **Draft a new release**。
-4. 标签填 `v0.2.0`，发布。
+4. 标签填 `v0.2.1`，发布。
 5. GitHub Actions 会自动验证并生成 `portrait-style-skill.zip` 附件。
 
 如果网页上传时看不到点开头的隐藏文件夹，使用 GitHub Desktop 上传整个项目目录，或者把仓库地址和本目录路径交给 Codex 代为推送。
@@ -276,5 +281,5 @@ python3 scripts/package_skill.py
 
 ## 许可与图片
 
-代码、提示词、引导流程和安装器使用 MIT License。人物照片及其肖像权由上传者自行处理。仓库不包含开发阶段的测试自拍、生成成片或第三方参考作品。
+提示词、文档、图片、脚本和安装器使用 [CC BY-NC 4.0](LICENSE)（署名—非商业性使用 4.0 国际）：个人、学习、研究和其他非营利用途免费，使用请署名「赛博菩萨」并注明仓库地址；商业用途需要单独授权，见 [COMMERCIAL.md](COMMERCIAL.md)。人物照片及其肖像权由上传者自行处理。除 `gallery.html` 演示页外，仓库不包含开发阶段的测试自拍、生成成片或第三方参考作品。
 

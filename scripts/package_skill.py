@@ -43,6 +43,10 @@ def main() -> None:
             package_root / "install-windows.bat",
         )
         shutil.copy2(ROOT / "README.md", package_root / "README.md")
+        for legal_file in ("LICENSE", "COMMERCIAL.md", "NOTICE.md"):
+            source = ROOT / legal_file
+            if source.is_file():
+                shutil.copy2(source, package_root / legal_file)
 
         gallery = ROOT / "gallery.html"
         if gallery.is_file():

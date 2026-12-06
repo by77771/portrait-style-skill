@@ -1,13 +1,13 @@
 {
   "name": "portrait-style-skill",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Guide an adult man's selfie into tested, identity-preserving cinematic portrait styles with retouching, flexible hair, and natural adult proportions.",
   "author": {
-    "name": "by77771"
+    "name": "赛博菩萨"
   },
   "homepage": "https://github.com/by77771/portrait-style-skill",
   "repository": "https://github.com/by77771/portrait-style-skill.git",
-  "license": "MIT",
+  "license": "CC-BY-NC-4.0",
   "keywords": [
     "codex",
     "skill",
@@ -23,7 +23,7 @@
     "displayName": "Portrait Style",
     "shortDescription": "一步一步引导一张自拍生成风格肖像",
     "longDescription": "面向成年男士写真，以对话引导用户完成照片检查、输出方式、风格选择、皮肤与发型设置、方案确认、成片生成和返修。保留眼型、鼻唇、下颌与辨识度，明显清理痘印和斑点，允许重新设计发型和服装，并控制头部比例、手部结构、人物边缘与光色融合。",
-    "developerName": "by77771",
+    "developerName": "赛博菩萨",
     "category": "Creativity",
     "capabilities": [
       "Read",
