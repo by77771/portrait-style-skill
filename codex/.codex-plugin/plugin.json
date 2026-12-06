@@ -1,0 +1,43 @@
+{
+  "name": "portrait-style-skill",
+  "version": "0.2.0",
+  "description": "Guide an adult man's selfie into tested, identity-preserving cinematic portrait styles with retouching, flexible hair, and natural adult proportions.",
+  "author": {
+    "name": "by77771"
+  },
+  "homepage": "https://github.com/by77771/portrait-style-skill",
+  "repository": "https://github.com/by77771/portrait-style-skill.git",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skill",
+    "portrait",
+    "selfie",
+    "image-generation",
+    "photography",
+    "retouching",
+    "ai-photography"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Portrait Style",
+    "shortDescription": "一步一步引导一张自拍生成风格肖像",
+    "longDescription": "面向成年男士写真，以对话引导用户完成照片检查、输出方式、风格选择、皮肤与发型设置、方案确认、成片生成和返修。保留眼型、鼻唇、下颌与辨识度，明显清理痘印和斑点，允许重新设计发型和服装，并控制头部比例、手部结构、人物边缘与光色融合。",
+    "developerName": "by77771",
+    "category": "Creativity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/by77771/portrait-style-skill",
+    "supportURL": "https://github.com/by77771/portrait-style-skill/issues",
+    "logo": "./assets/icon.svg",
+    "brandColor": "#D7B98A",
+    "defaultPrompt": [
+      "使用 $portrait-style-skill 将这张自拍生成冷蓝车库全身电影肖像",
+      "使用 $portrait-style-skill 生成一张干净、自然、没有明显痘印的黑白男士肖像",
+      "使用 $portrait-style-skill 让我保持本人五官，但换成更精神的发型和正式西装"
+    ]
+  }
+}
+

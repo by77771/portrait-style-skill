@@ -1,0 +1,8 @@
+interface:
+  display_name: "Portrait Style"
+  short_description: "引导一张男士自拍生成实测肖像风格"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#D7B98A"
+  default_prompt: "Use $portrait-style-skill to turn this selfie into a clean, cinematic portrait while preserving the person's facial identity and natural adult proportions."
+

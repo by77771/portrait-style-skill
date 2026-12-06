@@ -1,0 +1,21 @@
+{
+  "name": "portrait-style",
+  "interface": {
+    "displayName": "Portrait Style"
+  },
+  "plugins": [
+    {
+      "name": "portrait-style-skill",
+      "source": {
+        "source": "local",
+        "path": "./codex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}
+
